@@ -1,11 +1,11 @@
 # Hi, I'm M-Hassan 👋
 
-### Frontend developer from Egypt, currently exploring backend development with .NET.
+### Backend developer from Egypt, focused on building with .NET.
 
 ## What I'm working on
 
 - 📚 Developing [LibraryManagement](https://github.com/M-Hassan204/LibraryManagement)
-- 🌱 Learning .NET and growing my backend skills
+- 🌱 Building with .NET and continuing to grow my backend skills
 
 ## Languages and tools
 
